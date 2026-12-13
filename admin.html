@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>HOTEL SRK — Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0a0906;color:#f3ead2;font-family:Inter,system-ui,sans-serif;min-height:100vh}
+.banner{background:#000;color:#d4af37;text-align:center;padding:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid #d4af3755}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 90px}
+h1{font-family:Cinzel,serif;color:#d4af37;text-align:center;font-size:30px;letter-spacing:.08em;margin:18px 0 4px}
+.sub{text-align:center;color:#b8a97e;font-size:13px;margin-bottom:22px}
+.card{background:#14110a;border:1px solid #d4af3744;border-radius:16px;padding:18px;margin-bottom:14px}
+label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#cbbd8f;margin:12px 0 6px}
+input,select{width:100%;background:#000;border:1px solid #d4af3755;border-radius:10px;color:#fff;padding:12px;font-size:16px}
+input:focus,select:focus{outline:2px solid #d4af37}
+.btn{background:linear-gradient(180deg,#e8c766,#b8912a);color:#1a1405;border:0;border-radius:999px;padding:13px 22px;font-weight:700;font-size:15px;cursor:pointer;width:100%}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:#d4af37;border:1px solid #d4af37}
+.btn.small{width:auto;padding:9px 16px;font-size:13px}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.msg{border-radius:10px;padding:12px;margin:14px 0;font-size:14px;display:none}
+.msg.err{display:block;background:#3a0d0d;color:#ffb4b4;border:1px solid #a33}
+.msg.ok{display:block;background:#0d2f16;color:#a9e8bb;border:1px solid #2e7d46}
+.item{display:flex;gap:12px;align-items:center;background:#14110a;border:1px solid #d4af3733;border-radius:14px;padding:10px;margin-bottom:10px}
+.item img{width:64px;height:64px;object-fit:cover;border-radius:10px;background:#222;flex:none}
+.item .meta{flex:1;min-width:0}
+.item .name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .info{color:#b8a97e;font-size:13px;margin-top:2px}
+.badge{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:4px;vertical-align:2px}
+.badge.veg{color:#1db954;border:1.5px solid #1db954}
+.badge.nonveg{color:#e23b3b;border:1.5px solid #e23b3b}
+.toolbar{display:flex;gap:10px;margin-bottom:14px}
+.toolbar input{flex:1}
+.savebar{position:fixed;left:0;right:0;bottom:0;background:#000000ee;border-top:1px solid #d4af3755;padding:12px 16px;display:none}
+.savebar .inner{max-width:860px;margin:0 auto}
+.hidden{display:none!important}
+.photoPrev{width:100%;max-height:220px;object-fit:cover;border-radius:12px;margin-top:10px;background:#222}
+.hint{color:#8f8262;font-size:12px;margin-top:8px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="banner">Design Under Process — Demo Only</div>
+<div class="wrap">
+  <h1>HOTEL SRK</h1>
+  <div class="sub">Owner Admin — menu, photo &amp; price only</div>
+
+  <!-- LOGIN -->
+  <div id="loginBox" class="card">
+    <label for="password">Admin Password</label>
+    <input id="password" type="password" autocomplete="current-password" placeholder="Enter password">
+    <div id="loginMsg" class="msg"></div>
+    <div style="height:14px"></div>
+    <button class="btn" id="loginBtn">Login</button>
+    <p class="hint">Only the password is needed. After login you can add menu items, change photos and prices. Saved changes show live on the website.</p>
+  </div>
+
+  <!-- ADMIN -->
+  <div id="adminBox" class="hidden">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search menu item…">
+      <button class="btn small" id="addBtn" style="flex:none">+ Add Item</button>
+    </div>
+    <div id="adminMsg" class="msg"></div>
+    <div id="list"></div>
+    <button class="btn ghost" id="logoutBtn">Logout</button>
+  </div>
+
+  <!-- EDIT -->
+  <div id="editBox" class="card hidden">
+    <h2 id="editTitle" style="font-family:Cinzel,serif;color:#d4af37;font-size:20px">Edit Item</h2>
+    <label>Item Name</label>
+    <input id="fName" type="text" placeholder="e.g. Chicken Biryani">
+    <div class="row">
+      <div><label>Category</label><select id="fCat"></select></div>
+      <div><label>Veg / Non-Veg</label>
+        <select id="fVeg"><option value="nonveg">🔴 Non-Veg</option><option value="veg">🟢 Veg</option></select>
+      </div>
+    </div>
+    <div class="row">
+      <div><label>Price ₹ (Full)</label><input id="fPrice" type="number" inputmode="numeric" min="0" placeholder="240"></div>
+      <div><label>Half Price ₹ (optional)</label><input id="fHalf" type="number" inputmode="numeric" min="0" placeholder="155"></div>
+    </div>
+    <label>Photo</label>
+    <input id="fPhoto" type="file" accept="image/*">
+    <img id="photoPrev" class="photoPrev hidden" alt="Item photo preview">
+    <div id="editMsg" class="msg"></div>
+    <div style="height:14px"></div>
+    <div class="row">
+      <button class="btn ghost" id="cancelBtn">Cancel</button>
+      <button class="btn" id="doneBtn">Done</button>
+    </div>
+    <div style="height:10px"></div>
+    <button class="btn ghost" id="deleteBtn" style="color:#ff9c9c;border-color:#a33">Delete This Item</button>
+    <p class="hint">After Done, tap <b>Save &amp; Make Live</b> at the bottom. The website updates immediately.</p>
+  </div>
+</div>
+
+<div class="savebar" id="savebar"><div class="inner">
+  <button class="btn" id="saveBtn">Save &amp; Make Live</button>
+</div></div>
+
+<script>
+const CATEGORIES=['Chicken Biryani','Veg Biryani','Starters','Chinese','Curries & Rolls','Rice & Noodles','Tandoori','Beverages'];
+let token=sessionStorage.getItem('srkAdminToken')||'';
+let items=[], photos={}, editingId=null, dirty=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function showMsg(id,text,ok){const m=$(id);m.textContent=text;m.className='msg '+(ok?'ok':'err');}
+function priceText(it){
+  if(it.price!=null&&it.halfPrice!=null)return 'Full ₹'+it.price+' · Half ₹'+it.halfPrice;
+  if(it.price!=null)return '₹'+it.price;
+  if(it.halfPrice!=null)return 'Half ₹'+it.halfPrice;
+  return '';
+}
+async function loadMenu(){
+  const r=await fetch('/api/menu',{cache:'no-store'});
+  const d=await r.json();
+  items=Array.isArray(d.items)?d.items:[];
+  renderList();
+}
+function renderList(){
+  const q=$('search').value.trim().toLowerCase();
+  const list=items.filter(it=>!q||it.name.toLowerCase().includes(q)||it.category.toLowerCase().includes(q));
+  $('list').innerHTML=list.map(it=>
+    '<div class="item"><img src="'+esc(it.image||'')+'" alt="" onerror="this.style.visibility=\'hidden\'">'+
+    '<div class="meta"><div class="name"><span class="badge '+(it.veg?'veg':'nonveg')+'">'+(it.veg?'VEG':'NON-VEG')+'</span> '+esc(it.name)+'</div>'+
+    '<div class="info">'+esc(it.category)+' · '+esc(priceText(it))+'</div></div>'+
+    '<button class="btn small ghost" data-edit="'+esc(it.id)+'">Edit</button></div>'
+  ).join('')||'<p class="hint">No items found.</p>';
+  document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>openEdit(b.dataset.edit));
+  $('savebar').style.display=dirty?'block':'none';
+}
+function openEdit(id){
+  editingId=id;
+  const it=items.find(x=>x.id===id)||{name:'',category:'Chicken Biryani',veg:false,price:null,halfPrice:null,image:''};
+  $('editTitle').textContent=id?'Edit Item':'Add New Item';
+  $('fName').value=it.name;$('fCat').value=it.category;$('fVeg').value=it.veg?'veg':'nonveg';
+  $('fPrice').value=it.price??'';$('fHalf').value=it.halfPrice??'';
+  $('fPhoto').value='';
+  const prev=$('photoPrev');
+  if(it.image){prev.src=it.image;prev.classList.remove('hidden');}else prev.classList.add('hidden');
+  $('deleteBtn').style.display=id?'block':'none';
+  $('editMsg').className='msg';
+  $('adminBox').classList.add('hidden');$('editBox').classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+function closeEdit(){$('editBox').classList.add('hidden');$('adminBox').classList.remove('hidden');renderList();}
+function compressPhoto(file){
+  return new Promise((resolve,reject)=>{
+    const img=new Image();
+    img.onload=()=>{
+      const max=900,scale=Math.min(1,max/Math.max(img.width,img.height));
+      const c=document.createElement('canvas');
+      c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);
+      c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      URL.revokeObjectURL(img.src);
+      resolve(c.toDataURL('image/jpeg',0.82));
+    };
+    img.onerror=reject;
+    img.src=URL.createObjectURL(file);
+  });
+}
+let pendingPhoto='';
+$('fPhoto').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;
+  pendingPhoto=await compressPhoto(f);
+  const prev=$('photoPrev');prev.src=pendingPhoto;prev.classList.remove('hidden');
+});
+$('doneBtn').onclick=()=>{
+  const name=$('fName').value.trim();
+  const price=$('fPrice').value===''?null:Number($('fPrice').value);
+  const half=$('fHalf').value===''?null:Number($('fHalf').value);
+  if(!name)return showMsg('editMsg','Please enter item name.');
+  if(price==null&&half==null)return showMsg('editMsg','Please enter price.');
+  let it=items.find(x=>x.id===editingId);
+  if(!it){
+    it={id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+Date.now().toString(36),available:true,desc:'',image:''};
+    items.unshift(it);
+  }
+  it.name=name;it.category=$('fCat').value;it.veg=$('fVeg').value==='veg';
+  it.price=price;it.halfPrice=half;
+  if(pendingPhoto){photos[it.id]=pendingPhoto;it.image=pendingPhoto;}
+  pendingPhoto='';dirty=true;closeEdit();
+  showMsg('adminMsg','Item updated. Tap Save & Make Live below.',true);
+};
+$('deleteBtn').onclick=()=>{
+  if(!confirm('Delete this item from the menu?'))return;
+  items=items.filter(x=>x.id!==editingId);dirty=true;closeEdit();
+  showMsg('adminMsg','Item deleted. Tap Save & Make Live below.',true);
+};
+$('cancelBtn').onclick=()=>{pendingPhoto='';closeEdit();};
+$('addBtn').onclick=()=>openEdit(null);
+$('search').addEventListener('input',renderList);
+$('saveBtn').onclick=async()=>{
+  const btn=$('saveBtn');btn.disabled=true;btn.textContent='Saving…';
+  try{
+    const clean=items.map(it=>({...it,image:String(it.image||'').startsWith('data:')?'':it.image}));
+    const r=await fetch('/api/admin/menu',{method:'POST',
+      headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
+      body:JSON.stringify({items:clean,photos})});
+    const d=await r.json();
+    if(!r.ok)throw new Error(d.error||'Save failed');
+    items=d.menu.items;photos={};dirty=false;renderList();
+    showMsg('adminMsg','Saved ✅ Menu is now live on the website ('+d.items+' items).',true);
+  }catch(e){showMsg('adminMsg',e.message);}
+  btn.disabled=false;btn.textContent='Save & Make Live';
+};
+async function login(){
+  const btn=$('loginBtn');btn.disabled=true;btn.textContent='Checking…';
+  try{
+    const r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({password:$('password').value})});
+    const d=await r.json();
+    if(!r.ok)throw new Error(d.error||'Login failed');
+    token=d.token;sessionStorage.setItem('srkAdminToken',token);
+    await enterAdmin();
+  }catch(e){showMsg('loginMsg',e.message);}
+  btn.disabled=false;btn.textContent='Login';
+}
+async function enterAdmin(){
+  $('loginBox').classList.add('hidden');$('adminBox').classList.remove('hidden');
+  await loadMenu();
+}
+$('loginBtn').onclick=login;
+$('password').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
+$('logoutBtn').onclick=()=>{token='';sessionStorage.removeItem('srkAdminToken');location.reload();};
+$('fCat').innerHTML=CATEGORIES.map(c=>'<option>'+c+'</option>').join('');
+if(token)enterAdmin().catch(()=>{});
+</script>
+</body>
+</html>

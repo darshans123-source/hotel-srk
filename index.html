@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>HOTEL SRK — Biryani, Chinese &amp; Indian Fast Food in Raichur</title>
+<meta name="description" content="Hotel SRK, Ashok Nagar, Raichur — casual restaurant serving affordable Indian and Chinese fast food. Biryani, starters, Chinese, curries, rolls, rice &amp; noodles. ₹1–200 per person. Delivery, takeaway &amp; dine-in. Call: 9035963622, 9611118496. Design under process — demo only.">
+<meta property="og:title" content="HOTEL SRK — Experience the Real Taste">
+<meta property="og:description" content="Delicious Biryani, Chinese &amp; Indian fast food – Made with Love. 14, Sathyanath Colony Rd, Ashok Nagar, Raichur, Karnataka 584103.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/entrance-poster.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Hotel SRK","slogan":"Authentic Taste, Quality & Happiness.","description":"Casual restaurant serving a variety of affordable Indian and Chinese fast food.","servesCuisine":["Biryani","Chinese","Indian Fast Food"],"priceRange":"₹1–200","telephone":"+91 9035963622","address":{"@type":"PostalAddress","streetAddress":"14, Sathyanath Colony Rd, Ashok Nagar","addressLocality":"Raichur","addressRegion":"Karnataka","postalCode":"584103","addressCountry":"IN"},"sameAs":["https://share.google/6UWPVVGqWpddcC4Z3"]}
+</script>
+<style>
+:root{
+  --bg:#0a0908; --bg2:#12100d; --card:#171410; --card2:#1d1913;
+  --gold:#c9a24b; --gold2:#e6c87a; --gold-dim:rgba(201,162,75,.35);
+  --ink:#f5efe3; --muted:#b8ad97; --faint:#8a7f68;
+  --line:rgba(201,162,75,.22);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+  --r:18px; --banner-h:44px;
+  --bottom-pad:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.6;padding-bottom:var(--bottom-pad);overflow-x:hidden;overflow-anchor:none}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;min-height:36px}
+input,select,textarea{font-family:inherit;font-size:1rem}
+::selection{background:var(--gold);color:#141005}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12}
+section[id],header[id]{scroll-margin-top:calc(var(--banner-h) + 80px)}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:500}
+.sec{padding:84px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 40px}
+.sec-head h2{font-size:clamp(2rem,5vw,3rem);margin:12px 0 10px}
+.sec-head h2 em{color:var(--gold2);font-style:italic}
+.sec-head p{color:var(--muted)}
+.rule{width:72px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto 0;position:relative}
+.rule::after{content:"◆";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:var(--gold);font-size:.55rem;background:var(--bg);padding:0 8px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* demo banner */
+.demo-banner{position:fixed;top:0;left:0;right:0;height:var(--banner-h);z-index:90;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 12px;background:linear-gradient(90deg,#070605,#1d160b 50%,#070605);color:var(--gold2);border-bottom:1px solid var(--gold);font-size:.8rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;text-align:center;white-space:nowrap}
+.demo-banner::before,.demo-banner::after{content:"◆";font-size:.52rem;color:var(--gold)}
+@media(max-width:480px){.demo-banner{font-size:.67rem;letter-spacing:.15em;gap:10px}}
+/* nav */
+nav{position:fixed;top:var(--banner-h);left:0;right:0;z-index:60;background:rgba(10,9,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto}
+.mono{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:800;color:var(--gold2);font-size:.95rem;letter-spacing:.04em;flex:none;background:radial-gradient(circle at 35% 30%,#2a2113,#100d09)}
+.brand b{font-family:var(--serif);font-size:1.28rem;letter-spacing:.14em;font-weight:800;display:block;line-height:1}
+.brand small{color:var(--gold);letter-spacing:.3em;font-size:.58rem;text-transform:uppercase}
+.nav-links{display:flex;gap:30px;font-size:.92rem;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{padding:8px 2px;color:var(--muted);transition:color .25s}
+.nav-links a:hover{color:var(--gold2)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);width:44px;height:44px;font-size:1.15rem}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 4% 18px;background:rgba(10,9,8,.96)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 6px;letter-spacing:.16em;text-transform:uppercase;font-size:.95rem;border-bottom:1px solid rgba(201,162,75,.12)}
+@media(max-width:820px){.nav-links{display:none}.burger{display:block}.brand small{display:none}.brand b{white-space:nowrap;font-size:1.05rem;letter-spacing:.1em}.nav-in{gap:10px}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:calc(var(--banner-h) + 68px + 44px) 0 96px;background:#050403}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:0;pointer-events:none}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,4,3,.66) 0%,rgba(5,4,3,.34) 32%,rgba(5,4,3,.52) 66%,var(--bg) 100%),radial-gradient(85% 62% at 50% 46%,transparent 42%,rgba(5,4,3,.5) 100%)}
+.hero-in{position:relative;z-index:2;max-width:840px}
+.hero-brand{font-family:var(--serif);font-weight:800;letter-spacing:.2em;font-size:clamp(2.7rem,8.5vw,5.4rem);line-height:1.05;color:#fff;text-shadow:0 8px 44px rgba(0,0,0,.6)}
+.hero-brand span{color:var(--gold2)}
+.hero h1{font-size:clamp(1.75rem,4.8vw,3rem);font-style:italic;font-weight:600;margin-top:16px;text-shadow:0 4px 26px rgba(0,0,0,.55)}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.enter{opacity:0;animation:rise 1.05s cubic-bezier(.22,.8,.3,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.55s}.d4{animation-delay:.78s}.d5{animation-delay:.95s}.d6{animation-delay:1.12s}.d7{animation-delay:1.3s}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+.hero-scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:2;width:46px;height:46px;border:1px solid var(--gold-dim);border-radius:50%;display:grid;place-items:center;color:var(--gold2);background:rgba(5,4,3,.45);backdrop-filter:blur(4px);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,7px)}}
+@media(prefers-reduced-motion:reduce){.enter{opacity:1;animation:none}.hero-scroll{animation:none}}
+.hero .tag{font-family:var(--serif);font-style:italic;color:var(--gold2);font-size:1.18rem;margin-top:12px;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.hero .sub{color:#ece2cb;font-size:1.16rem;margin:18px auto 32px;max-width:560px;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 30px;font-size:.98rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;border:1px solid var(--gold);transition:transform .25s,background .25s,color .25s;min-height:50px;text-align:center}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(10,9,8,.45);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold2);color:var(--gold2);transform:translateY(-2px)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px;justify-content:center}
+.chip{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.86rem;color:var(--muted);background:rgba(10,9,8,.55);backdrop-filter:blur(4px)}
+.chip b{color:var(--gold2);font-weight:500}
+@media(max-width:820px){.hero{padding-top:calc(var(--banner-h) + 68px + 30px)}.hero-brand{letter-spacing:.13em}}
+/* marquee */
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 30s linear infinite;font-family:var(--serif);letter-spacing:.28em;text-transform:uppercase;font-size:.85rem;color:var(--gold)}
+.marquee-track span{padding:0 26px;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g-item{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.g-item img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s ease}
+.g-item:hover img{transform:scale(1.05)}
+.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;background:linear-gradient(0deg,rgba(5,4,3,.88),transparent);font-family:var(--serif);font-size:1.08rem;color:#fff}
+.pos-65{object-position:50% 68%}
+.pos-night{object-position:50% 36%}
+@media(max-width:820px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}.g-item figcaption{font-size:.92rem;padding:26px 12px 10px}}
+/* menu */
+#menu{background:radial-gradient(900px 500px at 50% -80px,rgba(201,162,75,.09),transparent),var(--bg)}
+.menu-note{max-width:780px;margin:0 auto 26px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:15px 22px;color:var(--muted);font-size:.95rem;background:rgba(201,162,75,.05)}
+.menu-note b{color:var(--gold2);font-weight:500}
+.search{position:relative;max-width:560px;margin:0 auto 6px;width:100%}
+.search input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:14px 22px 14px 50px;outline:none;transition:border-color .25s}
+.search input:focus{border-color:var(--gold)}
+.search svg{position:absolute;left:19px;top:50%;transform:translateY(-50%);color:var(--gold)}
+.menu-tools{position:sticky;top:calc(var(--banner-h) + 68px);z-index:40;background:rgba(10,9,8,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);margin:14px calc(50% - 50vw) 8px;padding:12px calc(50vw - 50%) 0}
+.catbar{padding:10px 0 12px}
+.pills{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;max-width:1180px;margin-inline:auto}
+.pill{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:9px 18px;font-size:.9rem;letter-spacing:.05em;transition:all .25s;min-height:42px}
+.pill:hover{color:var(--gold2);border-color:var(--gold-dim)}
+.pill.active{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206;border-color:var(--gold);font-weight:500}
+@media(max-width:640px){
+  .catbar{padding:10px 0}
+  .pills{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+  .pill{padding:8px 4px;font-size:.78rem;line-height:1.25;min-height:44px;border-radius:12px}
+}
+.result-count{text-align:center;color:var(--faint);font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;margin:16px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;overflow-anchor:none}
+@media(max-width:820px){.grid{grid-template-columns:1fr;gap:11px}}
+.dish{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .3s,transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.dish:hover{border-color:var(--gold-dim);transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.dish-img{position:relative;aspect-ratio:16/9;background:#241d12;flex:none}
+.dish-img>img{width:100%;height:100%;object-fit:cover}
+.dish-body{padding:14px 18px 16px}
+.dish-top{display:flex;align-items:flex-start;gap:12px}
+.vbadge{position:absolute;top:10px;left:10px;width:58px;padding:5px 2px 4px;background:#fff;border:2.5px solid #0a7d1e;border-radius:9px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 4px 14px rgba(0,0,0,.45);line-height:1;z-index:1}
+.vbadge .vdot{width:21px;height:21px;border-radius:50%;background:#0a7d1e;flex:none}
+.vbadge .vtxt{font-weight:700;font-size:.56rem;letter-spacing:.02em;color:#0a7d1e;white-space:nowrap}
+.vbadge.nonveg{border-color:#cf1f26}
+.vbadge.nonveg .vdot{background:#cf1f26}
+.vbadge.nonveg .vtxt{color:#cf1f26;font-size:.5rem}
+.dish-name{flex:1;min-width:0}
+.dish-cat{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.dish-name h3{font-size:1.22rem;margin-top:2px}
+.dish-name p{color:var(--muted);font-size:.9rem;margin-top:3px}
+.price{text-align:right;flex:none}
+.price .amt{font-family:var(--serif);font-size:1.4rem;color:var(--gold2);font-weight:700;line-height:1.1}
+.price .lbl{display:block;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+.price .both{font-size:.92rem;color:var(--muted);line-height:1.45}
+.price .both b{font-family:var(--serif);color:var(--gold2);font-size:1.08rem}
+.empty{text-align:center;color:var(--muted);padding:60px 20px;border:1px dashed var(--line);border-radius:var(--r);grid-column:1/-1}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.about-img{border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.about-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.3}
+.about-copy h2{font-size:clamp(2rem,4.6vw,2.9rem);margin:12px 0 16px}
+.about-copy h2 em{color:var(--gold2)}
+.about-copy p{color:var(--muted);margin-bottom:14px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.point{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
+.point b{font-family:var(--serif);color:var(--gold2);font-size:1.15rem;display:block;margin-bottom:3px}
+.point span{color:var(--muted);font-size:.9rem}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:32px}}
+/* visit */
+#visit{background:var(--bg2);border-block:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:26px;align-items:stretch}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.visit-card h3{font-size:1.6rem;margin-bottom:14px}
+.visit-card p{color:var(--muted);margin-bottom:12px}
+.visit-card address{font-style:normal;font-size:1.06rem;line-height:1.75;margin-bottom:16px}
+.phones{margin-bottom:16px;line-height:1.9}
+.phones span{display:block;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.phones a{font-family:var(--serif);font-size:1.3rem;color:var(--gold2);font-weight:700}
+.phones a:hover{text-decoration:underline;text-underline-offset:4px}
+.visit-actions{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.visit-actions .btn{width:100%}
+.map-box{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map-box iframe{width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.25) contrast(1.05)}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+/* footer */
+footer{padding:64px 0 calc(40px + var(--bottom-pad));text-align:center}
+footer .mono{margin:0 auto 16px;width:56px;height:56px;font-size:1.1rem}
+footer h2{letter-spacing:.2em;font-size:1.7rem}
+footer .f-spec{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem;margin:8px 0 18px}
+footer address{font-style:normal;color:var(--muted);line-height:1.8}
+footer .f-phones{margin-top:12px;color:var(--muted)}
+footer .f-phones a{color:var(--gold2)}
+footer .f-links{margin-top:24px;display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase}
+footer .f-links a,footer .f-links button{color:var(--muted);background:none;border:none;padding:8px 2px;letter-spacing:.12em;text-transform:uppercase;font-size:.9rem}
+footer .f-links a:hover,footer .f-links button:hover{color:var(--gold2)}
+footer .fine{margin-top:26px;color:var(--faint);font-size:.85rem;line-height:1.9}
+/* admin */
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.field input,.field textarea,.field select{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 15px;outline:none}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}
+.x-btn{background:none;border:1px solid var(--line);color:var(--ink);width:42px;height:42px;border-radius:50%;font-size:1.05rem;flex:none}
+.admin{visibility:hidden;position:fixed;top:var(--banner-h);left:0;right:0;bottom:0;z-index:72;background:var(--bg);transform:translateY(102%);transition:transform .45s cubic-bezier(.22,.9,.3,1);overflow-y:auto;padding-bottom:calc(50px + var(--bottom-pad))}
+.admin.open{transform:none;visibility:visible}
+.admin-head{position:sticky;top:0;background:rgba(10,9,8,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:2}
+.admin-head .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
+.admin-head h2{font-size:1.55rem}
+.admin-sec{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:24px;margin-top:24px}
+.admin-sec h3{font-size:1.3rem;margin-bottom:6px}
+.admin-sec>p{color:var(--muted);font-size:.93rem;margin-bottom:16px}
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.admin-grid{grid-template-columns:1fr}}
+.check{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;background:var(--bg2)}
+.check input{width:22px;height:22px;accent-color:var(--gold);flex:none;margin-top:2px}
+.check span{color:var(--muted);font-size:.93rem}
+.check b{color:var(--ink);font-weight:500;display:block}
+.edit-item{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;background:var(--bg2)}
+.edit-top{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.edit-top h4{font-family:var(--serif);font-size:1.15rem;flex:1}
+.danger{background:none;border:1px solid rgba(220,90,70,.5);color:#f0927f;border-radius:999px;padding:9px 18px;min-height:40px}
+.admin-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.admin-actions .btn{padding:12px 24px;font-size:.88rem}
+textarea.code{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;min-height:110px}
+.toast{position:fixed;left:50%;bottom:calc(28px + var(--bottom-pad));transform:translate(-50%,20px);background:#221c12;border:1px solid var(--gold-dim);color:var(--ink);border-radius:999px;padding:12px 24px;z-index:95;opacity:0;pointer-events:none;transition:all .35s;max-width:92vw;text-align:center;font-size:.95rem;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* ===== ROYAL PALACE THEME ===== */
+:root{
+  --bg:#060504; --bg2:#0d0b08; --card:#14110c; --card2:#1a1610;
+  --gold:#c9a24b; --gold2:#f1d488; --gold3:#8c6f2a;
+  --gold-grad:linear-gradient(105deg,#8c6f2a 0%,#c9a24b 22%,#f6e6a8 48%,#d4af37 62%,#9a7b2e 100%);
+  --gold-soft:linear-gradient(135deg,#f1d488,#c9a24b 55%,#8c6f2a);
+  --royal-shadow:0 18px 42px rgba(0,0,0,.55),0 0 0 1px rgba(201,162,75,.06),0 8px 28px rgba(201,162,75,.07);
+  --serif:"Cinzel","Playfair Display",Georgia,serif;
+  --serif2:"Playfair Display",Georgia,serif;
+}
+body{background:radial-gradient(1100px 520px at 50% -120px,rgba(201,162,75,.07),transparent 65%),var(--bg)}
+h1,h2,h3,.brand b,footer h2,.visit-card h3,.admin-head h2{font-family:var(--serif)}
+.hero h1,.about-copy h2 em,.sec-head h2 em,.hero .tag{font-family:var(--serif2)}
+/* Gold gradient headings */
+.sec-head h2,.about-copy h2,footer h2{
+  background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  letter-spacing:.04em;line-height:1.15;padding-bottom:.08em;
+}
+.sec-head h2 em,.about-copy h2 em{
+  background:linear-gradient(105deg,#fff3c4,#e6c87a 55%,#b8912f);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--serif2);
+}
+.eyebrow{letter-spacing:.42em;font-size:.68rem;display:flex;align-items:center;justify-content:center;gap:14px}
+.eyebrow::before,.eyebrow::after{content:"";height:1px;width:34px;background:linear-gradient(90deg,transparent,var(--gold));flex:none}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.about-copy .eyebrow,.visit-card .eyebrow{justify-content:flex-start}
+.about-copy .eyebrow::before{display:none}
+/* Ornamental divider — thin gold lines + centre diamond */
+.rule{width:min(280px,72vw);height:20px;background:none;margin:20px auto 0;display:flex;align-items:center;justify-content:center;gap:0}
+.rule::before,.rule::after{content:"";flex:1;height:1px;position:static;transform:none;padding:0;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.rule{position:relative}
+.rule i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);flex:none;margin:0 12px;box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(201,162,75,.55);position:relative;z-index:1}
+.royal-orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 4px;max-width:340px}
+.royal-orn::before,.royal-orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(230,200,122,.9))}
+.royal-orn::after{background:linear-gradient(90deg,rgba(230,200,122,.9),transparent)}
+.royal-orn span{width:10px;height:10px;background:linear-gradient(135deg,#f6e6a8,#c9a24b);transform:rotate(45deg);flex:none;box-shadow:0 0 14px rgba(201,162,75,.65)}
+.royal-orn small{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none;opacity:.85}
+/* Nav — royal seal */
+nav{background:rgba(6,5,4,.92);border-bottom:1px solid rgba(201,162,75,.35);box-shadow:0 1px 0 rgba(246,230,168,.08),0 14px 34px rgba(0,0,0,.35)}
+.mono{border:1.5px solid var(--gold);outline:1px solid rgba(201,162,75,.35);outline-offset:3px;background:radial-gradient(circle at 35% 28%,#332713,#0f0c07 72%);color:#f1d488;box-shadow:inset 0 0 0 3px #0a0908,0 0 18px rgba(201,162,75,.18)}
+.brand b{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.22em}
+.brand small{letter-spacing:.38em}
+/* Hero — royal gold frame over video */
+.hero{isolation:isolate}
+.hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(230,200,122,.55);z-index:3;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:20px;border:1px solid rgba(201,162,75,.22);z-index:3;pointer-events:none}
+.hero-frame-corner{position:absolute;width:22px;height:22px;z-index:4;pointer-events:none}
+.hero-frame-corner::before{content:"◆";color:var(--gold2);font-size:.62rem;position:absolute;line-height:1;text-shadow:0 0 12px rgba(201,162,75,.8)}
+.hfc-tl{top:9px;left:11px}.hfc-tr{top:9px;right:11px}.hfc-bl{bottom:9px;left:11px}.hfc-br{bottom:9px;right:11px}
+.hero-brand{
+  font-family:var(--serif);font-weight:800;letter-spacing:.24em;
+  background:linear-gradient(180deg,#fff8d6 0%,#f1d488 38%,#c9a24b 62%,#f6e6a8 82%,#8c6f2a 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:none;filter:drop-shadow(0 10px 28px rgba(0,0,0,.65)) drop-shadow(0 0 22px rgba(201,162,75,.18));
+}
+.hero-brand span{background:linear-gradient(180deg,#fff,#f1d488 45%,#c9a24b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .eyebrow{color:#f1d488}
+.hero .tag{letter-spacing:.02em}
+.hero .sub{letter-spacing:.06em;text-transform:none}
+.hero-subtitle-royal{letter-spacing:.52em;text-transform:uppercase;font-size:.72rem;color:rgba(241,212,136,.95);font-weight:500;margin-top:6px;text-indent:.52em}
+.btn{letter-spacing:.18em;border-width:1px}
+.btn-gold{background:var(--gold-soft);color:#171006;box-shadow:0 10px 26px rgba(201,162,75,.28),inset 0 1px 0 rgba(255,255,255,.55);border-color:#f1d488}
+.btn-gold:hover{box-shadow:0 14px 32px rgba(201,162,75,.38),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-ghost{background:rgba(6,5,4,.55);border-color:rgba(230,200,122,.65);color:#f5efe3;backdrop-filter:blur(6px)}
+.chip{border-color:rgba(201,162,75,.38);background:rgba(6,5,4,.62)}
+.demo-banner{background:linear-gradient(90deg,#050403,#241a09 50%,#050403);border-bottom:1px solid #c9a24b;box-shadow:0 1px 0 rgba(246,230,168,.25)}
+/* Marquee */
+.marquee{background:#0a0806;border-block:1px solid rgba(201,162,75,.35)}
+.marquee-track{color:#d8b95e}
+/* Menu — royal cards */
+#menu{background:radial-gradient(900px 480px at 50% -60px,rgba(201,162,75,.10),transparent 65%),var(--bg)}
+.menu-note{border-color:rgba(201,162,75,.35);background:linear-gradient(180deg,rgba(201,162,75,.08),rgba(201,162,75,.03));box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
+.search input{background:#100d09;border-color:rgba(201,162,75,.35);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.catbar{background:rgba(6,5,4,.96);border-block:1px solid rgba(201,162,75,.35)}
+.pill{background:#0f0c09;border-color:rgba(201,162,75,.32);color:#cbbd97;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}
+.pill.active{background:var(--gold-soft);color:#171006;border-color:#f1d488;box-shadow:0 8px 20px rgba(201,162,75,.28);font-weight:600}
+.dish{background:linear-gradient(165deg,#1d1811,#12100c 70%);border:1px solid rgba(201,162,75,.30);border-radius:18px;box-shadow:var(--royal-shadow)}
+.dish:hover{border-color:rgba(241,212,136,.75);transform:translateY(-4px);box-shadow:0 22px 44px rgba(0,0,0,.6),0 0 0 1px rgba(201,162,75,.12),0 10px 30px rgba(201,162,75,.10)}
+.dish-img{box-shadow:inset 0 0 0 1px rgba(201,162,75,.18)}
+.dish-img::after{content:"";position:absolute;inset:8px;border:1px solid rgba(255,244,196,.14);pointer-events:none}
+.dish-name h3{font-family:var(--serif2);letter-spacing:.01em}
+.dish-cat{color:#d8b95e}
+.price .amt,.price .both b{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.result-count{color:#9a8a64}
+/* Gallery — framed like palace pictures */
+.g-item{border:1px solid rgba(201,162,75,.45);outline:1px solid rgba(201,162,75,.16);outline-offset:-7px;border-radius:14px;box-shadow:var(--royal-shadow);background:#0d0b08}
+.g-item img{filter:saturate(1.02) contrast(1.03)}
+.g-item figcaption{font-family:var(--serif);letter-spacing:.14em;text-transform:uppercase;font-size:.92rem;color:#f1d488}
+/* About / Visit */
+.about-img{border:1px solid rgba(201,162,75,.5);outline:1px solid rgba(201,162,75,.18);outline-offset:-8px;border-radius:16px;box-shadow:var(--royal-shadow)}
+.point{background:linear-gradient(160deg,#1a1610,#100d09);border-color:rgba(201,162,75,.32);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.point b{font-family:var(--serif)}
+#visit{background:linear-gradient(180deg,#0d0b08,#080706);border-block:1px solid rgba(201,162,75,.32)}
+.visit-card{background:linear-gradient(165deg,#1a1610,#100d09);border-color:rgba(201,162,75,.38);box-shadow:var(--royal-shadow)}
+.visit-card h3{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.06em}
+.map-box{border-color:rgba(201,162,75,.45);box-shadow:var(--royal-shadow)}
+.phones a{font-family:var(--serif2)}
+/* Footer — royal closing */
+footer{border-top:1px solid rgba(201,162,75,.28);background:radial-gradient(700px 260px at 50% 0,rgba(201,162,75,.08),transparent 70%),#050403;padding-top:56px}
+footer h2{font-size:clamp(1.9rem,5vw,2.4rem);letter-spacing:.26em;text-indent:.26em}
+footer .f-spec{letter-spacing:.42em;color:#d8b95e}
+.footer-orn{display:flex;align-items:center;justify-content:center;gap:12px;max-width:420px;margin:0 auto 26px}
+.footer-orn::before,.footer-orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.footer-orn::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.footer-orn span{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);flex:none;box-shadow:0 0 0 3px #050403,0 0 0 4px rgba(201,162,75,.5)}
+.footer-orn small{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none;opacity:.8}
+@media(max-width:640px){
+  .hero::before{inset:10px}.hero::after{inset:15px}
+  .hero-brand{letter-spacing:.16em}
+  .hero-subtitle-royal{letter-spacing:.34em;text-indent:.34em;font-size:.64rem}
+  .eyebrow{letter-spacing:.30em}
+  .eyebrow::before,.eyebrow::after{width:22px}
+  .sec-head h2{letter-spacing:.02em}
+}
+@media(prefers-reduced-motion:reduce){.dish:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner" role="note">Design Under Process — Demo Only</div>
+
+<nav aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" aria-label="Hotel SRK home">
+      <span class="mono">SRK</span>
+      <span><b>HOTEL SRK</b><small>Biryani · Chinese · Fast Food</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit Us</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit Us</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/entrance-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/entrance.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <span class="hero-frame-corner hfc-tl" aria-hidden="true"></span><span class="hero-frame-corner hfc-tr" aria-hidden="true"></span><span class="hero-frame-corner hfc-bl" aria-hidden="true"></span><span class="hero-frame-corner hfc-br" aria-hidden="true"></span>
+  <div class="wrap hero-in">
+    <p class="eyebrow enter d1">Raichur · Karnataka</p>
+    <p class="hero-brand enter d2">HOTEL <span>SRK</span></p>
+    <div class="royal-orn enter d3" aria-hidden="true"><small></small><span></span><small></small></div>
+    <p class="hero-subtitle-royal enter d3">A Royal Dining Experience</p>
+    <h1 class="enter d3">Experience the <em>Real Taste.</em></h1>
+    <p class="tag enter d4">Authentic Taste, Quality &amp; Happiness.</p>
+    <p class="sub enter d5">Delicious Biryani, Chinese &amp; Tandoori – Made with Love.</p>
+    <div class="hero-cta enter d6">
+      <a class="btn btn-gold" href="#menu">Explore Menu</a>
+      <a class="btn btn-ghost" href="#visit">Visit Us</a>
+    </div>
+    <div class="hero-chips enter d7">
+      <span class="chip"><b>Ashok Nagar</b>, Raichur</span>
+      <span class="chip"><b>₹1–200</b> per person</span>
+      <span class="chip">Delivery · Takeaway · Dine-in</span>
+      <span class="chip"><b>Door delivery</b> available</span>
+    </div>
+  </div>
+  <a class="hero-scroll" href="#menu" aria-label="Scroll down to the menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </a>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<section class="sec" id="gallery" aria-labelledby="gallery-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Gallery</p>
+      <h2 id="gallery-h">Hotel SRK, <em>in pictures</em></h2>
+      <p>Photos from our Google profile.</p>
+      <div class="rule"><i></i></div>
+    </div>
+    <div class="gallery-grid">
+      <figure class="g-item"><img src="assets/google-biryani.jpg" alt="Chicken biryani plate with lemon and onion" loading="lazy"><figcaption>Biryani</figcaption></figure>
+      <figure class="g-item"><img class="pos-65" src="assets/google-chicken-65.jpg" alt="Chicken 65 served in a white dish" loading="lazy"><figcaption>Chicken 65</figcaption></figure>
+      <figure class="g-item"><img src="assets/google-chilli-chicken.jpg" alt="Chilli chicken plate with onion and coriander" loading="lazy"><figcaption>Chilli Chicken</figcaption></figure>
+      <figure class="g-item"><img src="assets/google-chicken-curry.jpg" alt="Chicken curry bowl garnished with coriander" loading="lazy"><figcaption>Chicken Curry</figcaption></figure>
+      <figure class="g-item"><img class="pos-night" src="assets/google-signboard-night.jpg" alt="Hotel SRK illuminated signboard at night" loading="lazy"><figcaption>Hotel SRK at Night</figcaption></figure>
+      <figure class="g-item"><img src="assets/google-signboard-day.jpg" alt="Hotel SRK signboard in the daytime" loading="lazy"><figcaption>Hotel SRK Signboard</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="menu" aria-labelledby="menu-h" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Digital Menu</p>
+      <h2 id="menu-h">Tonight at <em>HOTEL SRK</em></h2>
+      <p>Browse by category or search your favourite. Full and Half prices are shown where both are available.</p>
+      <div class="rule"><i></i></div>
+    </div>
+    <div class="menu-note">
+      <b>Prices as per hotel menu card. Please confirm latest prices with the hotel.</b><br>
+      AC Charges ₹10 Extra Per Item. Door Delivery is available.
+    </div>
+    <div class="menu-tools">
+    <div class="search">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="search" placeholder="Search biryani, noodles, chicken 65, roll…" aria-label="Search food items">
+    </div>
+    <div class="catbar"><div class="pills" id="pills" role="group" aria-label="Menu categories"></div></div>
+    </div>
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+    <div class="grid" id="menuGrid"></div>
+    <div class="menu-note" style="margin-top:30px">
+      Prices as per hotel menu card. Please confirm latest prices with the hotel.<br>
+      <b>AC Charges ₹10 Extra Per Item. Door Delivery is available.</b>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about" aria-labelledby="about-h" style="padding-top:20px">
+  <div class="wrap about-grid">
+    <div class="about-img rv"><img class="pos-night" src="assets/google-signboard-night.jpg" alt="Hotel SRK illuminated signboard at night" loading="lazy"></div>
+    <div class="about-copy rv">
+      <p class="eyebrow">About Hotel SRK</p>
+      <h2>Authentic taste, quality <em>&amp; happiness</em></h2>
+      <p>In Ashok Nagar, Raichur, Hotel SRK is a casual restaurant serving a variety of affordable Indian and Chinese fast food — biryanis, starters, manchurian, curries, rolls, fried rice and noodles.</p>
+      <p>Honest prices of ₹1–200 per person, with delivery, takeaway and dine-in. Door delivery is available, and there is free street parking.</p>
+      <div class="about-points">
+        <div class="point"><b>Delivery</b><span>Door delivery is available.</span></div>
+        <div class="point"><b>Takeaway &amp; Dine-in</b><span>Parcel pickup or sit down with family.</span></div>
+        <div class="point"><b>Honest Prices</b><span>A full meal within ₹1–200 per person.</span></div>
+        <div class="point"><b>Free Street Parking</b><span>Easy to reach on Sathyanath Colony Rd.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Visit Us</p>
+      <h2 id="visit-h">Find your way <em>to the table</em></h2>
+      <div class="rule"><i></i></div>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Hotel SRK</h3>
+        <address>14, Sathyanath Colony Rd,<br>Ashok Nagar, Raichur,<br>Karnataka 584103</address>
+        <div class="phones">
+          <span>Call us</span>
+          <a href="tel:+919035963622">9035963622</a><br>
+          <a href="tel:+919611118496">9611118496</a>
+        </div>
+        <p>₹1–200 per person<br>Delivery · Takeaway · Dine-in<br>Free street parking · Door delivery available<br>AC Charges ₹10 Extra Per Item</p>
+        <div class="visit-actions">
+          <a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel%20SRK%2C%2014%2C%20Sathyanath%20Colony%20Rd%2C%20Ashok%20Nagar%2C%20Raichur%2C%20Karnataka%20584103">Get Directions</a>
+          <a class="btn btn-ghost" href="tel:+919035963622">Call 9035963622</a>
+          <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://share.google/6UWPVVGqWpddcC4Z3">View on Google</a>
+        </div>
+      </div>
+      <div class="map-box">
+        <iframe title="Map — Hotel SRK, Ashok Nagar, Raichur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Hotel%20SRK%2C%2014%2C%20Sathyanath%20Colony%20Rd%2C%20Ashok%20Nagar%2C%20Raichur%2C%20Karnataka%20584103&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-orn" aria-hidden="true"><small></small><span></span><small></small></div>
+    <span class="mono">SRK</span>
+    <h2>HOTEL SRK</h2>
+    <div class="royal-orn" aria-hidden="true"><small></small><span></span><small></small></div>
+    <p class="f-spec">Biryani | Chinese | Indian Fast Food</p>
+    <address>14, Sathyanath Colony Rd,<br>Ashok Nagar, Raichur,<br>Karnataka 584103</address>
+    <p class="f-phones">Call: <a href="tel:+919035963622">9035963622</a> · <a href="tel:+919611118496">9611118496</a></p>
+    <div class="f-links">
+      <a href="#gallery">Gallery</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit Us</a>
+      <a target="_blank" rel="noopener" href="https://share.google/6UWPVVGqWpddcC4Z3">Google Listing</a>
+      <a href="/admin">Admin</a>
+    </div>
+    <p class="fine">Authentic Taste, Quality &amp; Happiness.<br>Design Under Process — Demo Only</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* Categories shown to customers only when they have available items.
+   Tandoori & Beverages stay available in Admin for the owner to add later. */
+var CATEGORIES=["Chicken Biryani","Veg Biryani","Starters","Chinese","Curries & Rolls","Rice & Noodles","Tandoori","Beverages"];
+
+/* Real menu transcribed from the Hotel SRK menu-card photos on its Google
+   profile (card dated 06-03-2024). Row = [name, full/single price, half price, veg 1/0].
+   Half price 0 = no half portion. Full price 0 = only half sold. */
+var MENU_GROUPS=[
+["Chicken Biryani","Non-Veg Biryani",[
+ ["Mutton Biryani",0,180,0],
+ ["Lollipop Biryani",320,160,0],
+ ["Boneless Chicken Biryani",320,160,0],
+ ["Special Chicken Mughlai Biryani",320,170,0],
+ ["Chicken Biryani",240,155,0],
+ ["Egg Biryani",220,120,0],
+ ["Kushka Rice",170,90,0]
+]],
+["Veg Biryani","Veg Biryani",[
+ ["Kaju Biryani",300,170,1],
+ ["Veg Biryani",220,120,1],
+ ["Mushroom Biryani",220,120,1],
+ ["Paneer Biryani",220,120,1]
+]],
+["Starters","Starters / Snacks",[
+ ["Mutton Fry",320,0,0],
+ ["Chicken Lollipop (6 Pc)",220,0,0],
+ ["Chicken Lollipop (3 Pc)",120,0,0],
+ ["Apollo Chicken",200,0,0],
+ ["Chicken Majestic",200,0,0],
+ ["Chicken 65",180,0,0],
+ ["Chicken Pakoda (250 Grams)",100,0,0],
+ ["Egg Bhurji",35,0,0],
+ ["Omelette",30,0,0],
+ ["Boiled Egg (1 Pc)",10,0,0],
+ ["Paneer Chilly",160,0,1],
+ ["Paneer 65",160,0,1],
+ ["Mushroom Chilly",150,0,1],
+ ["Mushroom 65",150,0,1],
+ ["Veg Albela",150,0,1],
+ ["Roti Fry",100,0,1],
+ ["Finger Chips",90,0,1],
+ ["Aloo Chilly / Aloo 65",80,0,1],
+ ["Gobi Manchurian",75,0,1]
+]],
+["Chinese","Chinese",[
+ ["Chicken Manchurian",180,0,0],
+ ["Chicken Chilly",180,0,0],
+ ["Pepper Chicken",180,0,0],
+ ["Egg 65 / Chilly / Manchurian",120,0,0],
+ ["Paneer Manchurian",160,0,1],
+ ["Mushroom Manchurian",150,0,1],
+ ["Aloo Manchurian",80,0,1]
+]],
+["Curries & Rolls","Curries",[
+ ["Mutton Curry",320,0,0],
+ ["Ginger Mutton",320,0,0],
+ ["Mughlai Chicken",210,0,0],
+ ["Special Chicken",200,0,0],
+ ["Afghani Chicken",200,0,0],
+ ["Chicken Hyderabadi",200,0,0],
+ ["Butter Chicken",190,0,0],
+ ["Chicken Do-Piazza",180,0,0],
+ ["Ginger Chicken",180,0,0],
+ ["Normal Chicken Curry",150,0,0],
+ ["Egg Curry",90,0,0],
+ ["Egg Keema",90,0,0],
+ ["Paneer Kaju Curry",200,0,1],
+ ["Mushroom Kaju Curry",200,0,1],
+ ["Kaju Curry",200,0,1],
+ ["Paneer Butter Masala",160,0,1],
+ ["Palak Paneer Masala",150,0,1],
+ ["Paneer Ginger",150,0,1],
+ ["Mushroom Curry",150,0,1],
+ ["Dhal Tadka",110,0,1],
+ ["Dhal Kolhapuri",110,0,1],
+ ["Dhal Fry",110,0,1],
+ ["Mixed Veg Curry",100,0,1],
+ ["Tomato Curry",100,0,1]
+]],
+["Curries & Rolls","Rolls & Breads",[
+ ["Chicken 65 Roll",120,0,0],
+ ["Chicken Chilly Roll",120,0,0],
+ ["Chicken Cheese Roll",120,0,0],
+ ["Chicken Roll",105,0,0],
+ ["Egg Cheese Roll",70,0,0],
+ ["Egg Roll",60,0,0],
+ ["Paneer Tikka Roll",100,0,1],
+ ["Paneer Cheese Roll",90,0,1],
+ ["Paneer Roll",90,0,1],
+ ["Mushroom Roll",90,0,1],
+ ["Baby Corn Roll",70,0,1],
+ ["Parotta (1 Pc)",15,0,1],
+ ["Chapati (1 Pc)",10,0,1]
+]],
+["Rice & Noodles","Fried Rice",[
+ ["Chicken 65 Fried Rice",180,0,0],
+ ["Basmati Chicken Fried Rice",160,0,0],
+ ["Schezwan Chicken Fried Rice",140,0,0],
+ ["Chicken Triple Rice",140,0,0],
+ ["Chicken Fried Rice",130,0,0],
+ ["Basmati Egg Rice",120,0,0],
+ ["SRK Special Egg Rice",100,0,0],
+ ["Boiled Egg Rice",90,0,0],
+ ["Double Egg Rice",80,0,0],
+ ["Egg Rice",70,0,0],
+ ["Basmati Kaju Fried Rice",150,0,1],
+ ["Kaju Fried Rice",130,0,1],
+ ["Dhal Fried Rice",120,0,1],
+ ["Basmati Schezwan Rice",110,0,1],
+ ["Basmati Gobi Fried Rice",110,0,1],
+ ["Ghee Fried Rice",110,0,1],
+ ["Baby Corn Fried Rice",100,0,1],
+ ["Mushroom Fried Rice",100,0,1],
+ ["Basmati Lemon Rice",100,0,1],
+ ["Basmati Jeera Rice",100,0,1],
+ ["Basmati Masala Rice",100,0,1],
+ ["Basmati Fried Rice",100,0,1],
+ ["Paneer Fried Rice",100,0,1],
+ ["Curd Rice",90,0,1],
+ ["Gobi Fried Rice",90,0,1],
+ ["Schezwan Rice",80,0,1],
+ ["Lemon Rice",80,0,1],
+ ["Jeera Rice / Masala Rice",80,0,1],
+ ["Tomato Rice",80,0,1],
+ ["Veg Fried Rice",60,0,1]
+]],
+["Rice & Noodles","Noodles",[
+ ["Chicken Schezwan Noodles",125,0,0],
+ ["Chicken Fried Noodles",105,0,0],
+ ["Double Egg Noodles",80,0,0],
+ ["Boiled Egg Noodles",75,0,0],
+ ["Egg Noodles",60,0,0],
+ ["Paneer Noodles",100,0,1],
+ ["Gobi Noodles",90,0,1],
+ ["Veg Schezwan Noodles",80,0,1],
+ ["Baby Corn Noodles",80,0,1],
+ ["Mushroom Noodles",70,0,1],
+ ["Veg Noodles",60,0,1]
+]]
+];
+function defaultMenu(){
+  var items=[],id=1;
+  MENU_GROUPS.forEach(function(g){
+    g[2].forEach(function(r){
+      items.push({id:id++,name:r[0],cat:g[0],sub:g[1],price:r[1],half:r[2],veg:!!r[3],
+        desc:"",available:true});
+    });
+  });
+  return items;
+}
+var state={items:defaultMenu(),cat:"All",query:"",adminQuery:"",nextId:1000};
+state.nextId=state.items.length+1;
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function money(n){return "₹"+Number(n||0).toLocaleString("en-IN")}
+var toastTimer;
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},2600)}
+function hasFull(it){return Number(it.price)>0}
+function hasHalf(it){return Number(it.half)>0}
+
+/* marquee */
+(function(){var words=["Biryani","Chinese","Starters","Curries & Rolls","Rice & Noodles","Door Delivery","Hotel SRK · Raichur"];
+var seq=words.map(function(w){return "<span>"+w+" ◆</span>"}).join("");
+$("#marquee").innerHTML=seq+seq;})();
+
+/* menu render — showcase only, Full/Half shown as text */
+function customerCategories(){
+  return CATEGORIES.filter(function(c){
+    return state.items.some(function(it){return it.cat===c&&it.available!==false});
+  });
+}
+var lastPillsKey="";
+function renderPills(){
+  var cats=["All"].concat(customerCategories());
+  if(cats.indexOf(state.cat)===-1)state.cat="All";
+  var key=cats.join("|")+"#"+state.cat;
+  if(key===lastPillsKey)return; /* unchanged — don't churn the sticky bar while typing */
+  lastPillsKey=key;
+  $("#pills").innerHTML=cats.map(function(c){
+    return '<button class="pill'+(state.cat===c?" active":"")+'" data-cat="'+esc(c)+'">'+esc(c)+"</button>";
+  }).join("");
+}
+/* Filtering must never move the page. Rebuilding the grid destroys the
+   browser's scroll anchor and, when the list shrinks, the shorter page
+   clamps the scroll position — the view used to jump right down the page.
+   So: put the scroll position back after every render, and if the list
+   shrank out from under the user, land on the menu top (search + categories)
+   instead of the bottom of the page. */
+var menuTopTarget=null,toolsDocTop=null;
+function navBottomPx(){
+  return parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--banner-h"))+68;
+}
+function jumpTo(top){
+  var de=document.documentElement,prev=de.style.scrollBehavior;
+  de.style.scrollBehavior="auto";
+  window.scrollTo(0,top);
+  de.style.scrollBehavior=prev;
+}
+/* Remember where the search bar sits in the document. Once it is stuck to
+   the top its rect no longer reveals that spot, so measure it whenever it
+   is seen in its natural position. */
+function measureTools(){
+  var tools=document.querySelector(".menu-tools");if(!tools)return;
+  var r=tools.getBoundingClientRect();
+  if(r.top>navBottomPx()+1)toolsDocTop=r.top+window.scrollY;
+}
+function keepScrollAfterRender(y){
+  function fix(){
+    if(menuTopTarget!==null){
+      /* A menu-top landing was decided — re-assert it, never undo it. */
+      if(Math.abs(window.scrollY-menuTopTarget)>2)jumpTo(menuTopTarget);
+      return;
+    }
+    if(window.scrollY<y-2){
+      /* The page shrank out from under the user and the browser clamped
+         the scroll position: y no longer exists. Land on the menu top
+         (search + categories) instead of the bottom of the page. */
+      if(toolsDocTop===null)return;
+      menuTopTarget=Math.max(0,toolsDocTop-navBottomPx());
+      jumpTo(menuTopTarget);
+      setTimeout(function(){menuTopTarget=null},600);
+      return;
+    }
+    if(window.scrollY>y+1)jumpTo(y); /* something pushed the view down — put it back */
+  }
+  fix();
+  requestAnimationFrame(fix);
+}
+function visibleItems(){
+  return state.items.filter(function(it){
+    if(it.available===false)return false;
+    if(state.cat!=="All"&&it.cat!==state.cat)return false;
+    if(state.query){var q=state.query.toLowerCase();
+      if((it.name+" "+it.cat+" "+(it.sub||"")+" "+(it.desc||"")).toLowerCase().indexOf(q)===-1)return false;}
+    return true;
+  });
+}
+function priceHtml(it){
+  if(hasFull(it)&&hasHalf(it))
+    return '<div class="both">Full <b>'+money(it.price)+'</b><br>Half <b>'+money(it.half)+'</b></div>';
+  if(hasHalf(it))
+    return '<span class="amt">'+money(it.half)+'</span><span class="lbl">Half</span>';
+  return '<span class="amt">'+money(it.price)+'</span>';
+}
+/* Food photo per dish type — real Google-profile photos where they match,
+   premium dish photography for the rest. One consistent crop for all cards. */
+function dishImage(it){
+  if(it.image)return it.image;
+  var n=(it.name||"").toLowerCase(),c=it.cat||"",A="assets/";
+  function has(s){return n.indexOf(s)>-1}
+  if(has("roll"))return A+(it.veg?"menu-veg-roll.jpg":"menu-chicken-roll.jpg");
+  if(has("parotta")||has("chapati")||has("roti fry"))return A+"menu-parotta.jpg";
+  if(has("noodles"))return A+((has("chicken")||has("egg"))?"menu-chicken-noodles.jpg":"menu-veg-noodles.jpg");
+  if(c==="Chicken Biryani"||c==="Veg Biryani"||has("biryani")||has("kushka")){
+    if(has("mutton"))return A+"menu-mutton-biryani.jpg";
+    if(it.veg)return A+"menu-veg-biryani.jpg";
+    if(n==="chicken biryani")return A+"google-biryani.jpg";
+    return A+"menu-chicken-biryani.jpg";
+  }
+  if(has("fried rice")||(has("rice")&&c==="Rice & Noodles"))
+    return A+(it.veg?"menu-veg-fried-rice.jpg":"menu-chicken-fried-rice.jpg");
+  if(has("lollipop"))return A+"menu-chicken-lollipop.jpg";
+  if(has("chicken 65"))return A+"google-chicken-65.jpg";
+  if(has("pakoda"))return A+"menu-chicken-pakoda.jpg";
+  if(has("manchurian")){
+    if(has("chicken")||has("egg"))return A+"menu-chicken-manchurian.jpg";
+    if(has("paneer"))return A+"menu-paneer-chilli.jpg";
+    if(has("mushroom"))return A+"menu-mushroom.jpg";
+    return A+"menu-gobi-manchurian.jpg";
+  }
+  if(has("aloo")||has("gobi"))return A+"menu-gobi-manchurian.jpg";
+  if(has("paneer")&&(has("chilly")||has("65")))return A+"menu-paneer-chilli.jpg";
+  if(has("mushroom")&&(has("chilly")||has("65")))return A+"menu-mushroom.jpg";
+  if(has("chilly")||has("chilli"))return A+(it.veg?"menu-paneer-chilli.jpg":"google-chilli-chicken.jpg");
+  if(has("pepper chicken")||has("apollo")||has("majestic"))return A+"google-chilli-chicken.jpg";
+  if(has("finger chips"))return A+"menu-fries.jpg";
+  if(has("bhurji")||has("omelette")||has("boiled egg"))return A+"menu-egg.jpg";
+  if(has("butter chicken"))return A+"menu-butter-chicken.jpg";
+  if(has("egg curry")||has("egg keema"))return A+"menu-egg-curry.jpg";
+  if(has("kaju"))return A+"menu-kaju-curry.jpg";
+  if(has("paneer"))return A+"menu-paneer-curry.jpg";
+  if(has("mushroom"))return A+"menu-mushroom.jpg";
+  if(has("dhal"))return A+"menu-dal.jpg";
+  if(has("mutton"))return A+"menu-mutton-curry.jpg";
+  if(has("albela"))return A+"menu-veg-curry.jpg";
+  if(c==="Starters")return A+(it.veg?"menu-veg-curry.jpg":"google-chicken-65.jpg");
+  if(c==="Chinese")return A+"menu-chicken-manchurian.jpg";
+  if(c==="Curries & Rolls")return A+(it.veg?"menu-veg-curry.jpg":"google-chicken-curry.jpg");
+  if(c==="Rice & Noodles")return A+(it.veg?"menu-veg-fried-rice.jpg":"menu-chicken-fried-rice.jpg");
+  return A+"google-biryani.jpg";
+}
+/* Veg / Non-Veg badge — filled circle + label inside a coloured outline box,
+   white background so it stays readable on any food photo. Egg = Non-Veg. */
+function badgeHtml(it){
+  return '<span class="vbadge '+(it.veg?"veg":"nonveg")+'" role="img" aria-label="'+(it.veg?"Vegetarian":"Non-vegetarian")+'"><span class="vdot"></span><span class="vtxt">'+(it.veg?"VEG":"NON-VEG")+'</span></span>';
+}
+function renderMenu(){
+  var y=window.scrollY||window.pageYOffset;
+  measureTools();
+  renderPills();
+  var list=visibleItems(),grid=$("#menuGrid");
+  $("#resultCount").textContent=list.length+(list.length===1?" dish":" dishes")+(state.cat!=="All"?" · "+state.cat:"")+(state.query?' · "'+state.query+'"':"");
+  if(!list.length){grid.innerHTML='<div class="empty"><h3 style="font-size:1.4rem;margin-bottom:6px">Nothing matched</h3><p>Try another search or category.</p></div>';keepScrollAfterRender(y);return;}
+  grid.innerHTML=list.map(function(it){
+    return '<article class="dish">'
+      +'<div class="dish-img"><img src="'+dishImage(it)+'" alt="'+esc(it.name)+' at Hotel SRK" loading="lazy" decoding="async">'
+      +badgeHtml(it)
+      +'</div>'
+      +'<div class="dish-body"><div class="dish-top">'
+      +'<div class="dish-name"><span class="dish-cat">'+esc(it.sub||it.cat)+'</span><h3>'+esc(it.name)+'</h3>'
+      +(it.desc?'<p>'+esc(it.desc)+'</p>':"")
+      +'</div>'
+      +'<div class="price">'+priceHtml(it)+'</div>'
+      +'</div></div></article>';
+  }).join("");
+  keepScrollAfterRender(y);
+}
+
+/* events */
+document.addEventListener("click",function(e){
+  var t=e.target;
+  var pill=t.closest("[data-cat]");
+  if(pill){state.cat=pill.getAttribute("data-cat");renderMenu();return;}
+});
+$("#search").addEventListener("input",function(e){state.query=e.target.value.trim();renderMenu()});
+$("#burger").addEventListener("click",function(){
+  var m=$("#mobileMenu"),open=m.classList.toggle("open");
+  this.setAttribute("aria-expanded",open);this.textContent=open?"✕":"☰";
+});
+$("#mobileMenu").addEventListener("click",function(e){
+  if(e.target.tagName==="A"){$("#mobileMenu").classList.remove("open");$("#burger").textContent="☰";$("#burger").setAttribute("aria-expanded","false");}
+});
+/* hero entrance video — silent autoplay only: no controls, no sound.
+   Pauses when scrolled past or when the tab is hidden, to save data/battery. */
+(function(){
+  var v=document.querySelector(".hero-video");if(!v)return;
+  v.muted=true;
+  function tryPlay(){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  tryPlay();
+  v.addEventListener("canplay",tryPlay);
+  document.addEventListener("visibilitychange",function(){if(document.hidden)v.pause();else tryPlay()});
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting)tryPlay();else v.pause()});
+    },{threshold:.05}).observe(v);
+  }
+})();
+
+/* reveal on scroll */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}});
+  },{threshold:.12});
+  document.querySelectorAll(".rv,.g-item,.visit-card,.map-box").forEach(function(el){el.classList.add("rv");io.observe(el)});
+}else{document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")})}
+
+renderMenu();
+measureTools();
+window.addEventListener("load",measureTools);
+window.addEventListener("resize",measureTools);
+
+/* Live menu from GitHub database (via /api/menu). Embedded menu above is the
+   instant fallback; owner edits in /admin replace it here without redeploy. */
+(function(){
+  fetch('/api/menu',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+    if(!d||!Array.isArray(d.items)||!d.items.length)return;
+    state.items=d.items.map(function(it,i){return{
+      id:it.id||i+1,name:String(it.name||'Item'),
+      cat:CATEGORIES.indexOf(it.category)>-1?it.category:'Starters',
+      sub:String(it.category||''),
+      price:Math.max(0,Number(it.price)||0),
+      half:Math.max(0,Number(it.halfPrice)||0),
+      veg:!!it.veg,desc:String(it.desc||''),image:String(it.image||''),
+      available:it.available!==false};});
+    renderMenu();
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
