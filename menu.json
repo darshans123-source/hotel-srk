@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-13T14:54:15.000Z",
+  "updatedAt": "2026-12-13T14:55:36.491Z",
   "items": [
     {
       "id": "mutton-biryani",
-      "name": "Mutton Biryani",
+      "name": "Mutton Biryani full",
       "category": "Chicken Biryani",
       "veg": false,
-      "price": null,
+      "price": 240,
       "halfPrice": 180,
       "image": "assets/menu-mutton-biryani.jpg",
       "desc": "",
@@ -1117,7 +1117,7 @@
       "name": "Jeera Rice / Masala Rice",
       "category": "Rice & Noodles",
       "veg": true,
-      "price": 120,
+      "price": 80,
       "halfPrice": null,
       "image": "assets/menu-veg-fried-rice.jpg",
       "desc": "",
