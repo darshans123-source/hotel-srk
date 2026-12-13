@@ -51,12 +51,15 @@ input:focus,select:focus{outline:2px solid #d4af37}
 
   <!-- LOGIN -->
   <div id="loginBox" class="card">
-    <label for="password">Admin Password</label>
+    <label for="username">Username</label>
+    <input id="username" type="text" autocomplete="username" placeholder="Enter username">
+    <div style="height:12px"></div>
+    <label for="password">Password</label>
     <input id="password" type="password" autocomplete="current-password" placeholder="Enter password">
     <div id="loginMsg" class="msg"></div>
     <div style="height:14px"></div>
     <button class="btn" id="loginBtn">Login</button>
-    <p class="hint">Only the password is needed. After login you can add menu items, change photos and prices. Saved changes show live on the website.</p>
+    <p class="hint">After login you can add menu items, change photos and prices. Saved changes show live on the website.</p>
   </div>
 
   <!-- ADMIN -->
@@ -214,7 +217,7 @@ async function login(){
   const btn=$('loginBtn');btn.disabled=true;btn.textContent='Checking…';
   try{
     const r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({password:$('password').value})});
+      body:JSON.stringify({username:$('username').value,password:$('password').value})});
     const d=await r.json();
     if(!r.ok)throw new Error(d.error||'Login failed');
     token=d.token;sessionStorage.setItem('srkAdminToken',token);
@@ -228,6 +231,7 @@ async function enterAdmin(){
 }
 $('loginBtn').onclick=login;
 $('password').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
+$('username').addEventListener('keydown',e=>{if(e.key==='Enter')$('password').focus();});
 $('logoutBtn').onclick=()=>{token='';sessionStorage.removeItem('srkAdminToken');location.reload();};
 $('fCat').innerHTML=CATEGORIES.map(c=>'<option>'+c+'</option>').join('');
 if(token)enterAdmin().catch(()=>{});

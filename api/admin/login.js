@@ -1,4 +1,4 @@
-// POST /api/admin/login {password} — password only, no username
+// POST /api/admin/login {username,password} — owner admin login
 const { timingSafeEqual, makeToken, readBody } = require('../_lib');
 
 // simple in-memory rate limit (per warm instance)
@@ -14,15 +14,18 @@ module.exports = async (req, res) => {
   }
   let body;
   try { body = await readBody(req); } catch { return res.status(400).json({ ok: false, error: 'Bad request' }); }
+  const expectedUser = process.env.ADMIN_USERNAME || 'srkhotel';
   const expected = process.env.ADMIN_PASSWORD || '';
   if (!expected) {
     return res.status(500).json({ ok: false, error: 'Admin password is not set in Vercel yet (ADMIN_PASSWORD).' });
   }
-  if (!timingSafeEqual(body.password || '', expected)) {
+  const userOk = timingSafeEqual(String(body.username || '').trim().toLowerCase(), expectedUser.toLowerCase());
+  const passOk = timingSafeEqual(body.password || '', expected);
+  if (!userOk || !passOk) {
     rec.count += 1;
     if (rec.count >= 8) { rec.until = now + 5 * 60 * 1000; rec.count = 0; }
     attempts.set(ip, rec);
-    return res.status(401).json({ ok: false, error: 'Wrong password.' });
+    return res.status(401).json({ ok: false, error: 'Wrong username or password.' });
   }
   attempts.delete(ip);
   return res.status(200).json({ ok: true, token: makeToken() });
