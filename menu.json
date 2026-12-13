@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:52:13.249Z",
+  "updatedAt": "2026-12-13T14:54:15.000Z",
   "items": [
     {
       "id": "mutton-biryani",
@@ -1117,7 +1117,7 @@
       "name": "Jeera Rice / Masala Rice",
       "category": "Rice & Noodles",
       "veg": true,
-      "price": 80,
+      "price": 120,
       "halfPrice": null,
       "image": "assets/menu-veg-fried-rice.jpg",
       "desc": "",
